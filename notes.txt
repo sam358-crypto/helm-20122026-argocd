@@ -15,3 +15,61 @@ git status
 git add .
 git commit -m "Update demo-app chart"
 git push
+
+
+git status
+Check working tree, unmerged conflicts, and pending revert state
+
+git log -n 10 --oneline
+View compact commit history with commit IDs
+
+git log -n 5 --stat
+See which files each commit modified
+
+git show --stat <id>
+Inspect file changes inside a specific commit
+
+git show origin/main:values.yaml
+View values.yaml directly as it is on GitHub
+
+git show <id>:values.yaml
+View values.yaml as it existed in an older commit
+
+git rev-parse HEAD
+Get the full SHA of the current HEAD commit
+
+git add values.yaml
+Stage a specific file for commit
+
+git commit -m "<msg>"
+Save staged changes with a commit message
+
+git push origin main
+Push local commits to the GitHub main branch
+
+git revert --no-edit HEAD
+Undo the latest commit without opening an editor
+
+git revert --no-edit <id>
+Undo a specific commit ID by creating a new revert commit
+
+git revert --no-commit <old>^..<new>
+Undo a range of commits and combine them into one commit
+
+git revert --abort
+Cancel a stuck or conflicted revert operation
+
+git merge --abort
+Cancel a stuck or conflicted merge operation
+
+git diff --name-only --diff-filter=U
+List files currently in conflict (unmerged)
+
+git checkout --ours values.yaml
+Keep your current branch version of values.yaml during a conflict
+
+git revert --continue
+Finish the revert after resolving conflicts
+
+git checkout <id> -- values.yaml
+Restore values.yaml directly from any older commit ID
