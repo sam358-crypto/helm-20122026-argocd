@@ -1,9 +1,9 @@
 replicaCount: 2
 
 image:
-  repository: sam3583558/demo-app
+  repository: sam3583558/nginx-green
   pullPolicy: IfNotPresent
-  tag: "v1.0.2"
+  tag: "2.3"
 
 service:
   type: NodePort
