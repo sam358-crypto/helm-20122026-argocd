@@ -1,0 +1,17 @@
+# Initial push (sirf existing chart files)
+cd ~/kuberent_practice/argocd-project/demo-app
+echo "*.tgz" > .gitignore
+git init
+git add .
+git commit -m "Add demo-app chart"
+git branch -M main
+git remote add origin https://github.com/sam358-crypto/helm-20122026-argocd.git
+git push -u origin main
+
+# Daily maintenance (jab bhi values.yaml ya templates badlo)
+cd ~/kuberent_practice/argocd-project/demo-app
+helm lint .
+git status
+git add .
+git commit -m "Update demo-app chart"
+git push

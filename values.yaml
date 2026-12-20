@@ -1,0 +1,11 @@
+replicaCount: 2
+
+image:
+  repository: sam3583558/demo-app
+  pullPolicy: IfNotPresent
+  tag: "v1.0.2"
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30080
