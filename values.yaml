@@ -3,7 +3,7 @@ replicaCount: 2
 image:
   repository: sam3583558/nginx-green
   pullPolicy: IfNotPresent
-  tag: "2.4"
+  tag: "2.5"
 
 service:
   type: NodePort
